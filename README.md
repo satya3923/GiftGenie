@@ -75,6 +75,25 @@ The goal of GiftGenie is to simplify gift selection by combining AI-powered assi
 - Sensitive configuration files are excluded from version control.
 
 ## 👩‍💻 Developer
+## 📸 Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Find Gifts
+![Find Gifts](screenshots/find-gifts.png)
+
+### Occasions
+![Occasions](screenshots/occasions.png)
+
+### Wishlist
+![Wishlist](screenshots/wishlist.png)
+
+### AI Gift Assistant
+![AI Assistant](screenshots/ai-assistant.png)
 
 Developed as an AI-powered full-stack web application using React, Flask, MySQL, and Generative AI.
 
