@@ -1,0 +1,416 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+  display: flex;
+  background: #fffafd;
+  color: #443448;
+  font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.dashboard-sidebar {
+  width: 255px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fce5ef, #eee5ff);
+  padding: 30px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.dashboard-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #bd5489;
+  margin: 5px 10px 50px;
+}
+
+.logo-symbol {
+  width: 37px;
+  height: 37px;
+  border-radius: 12px;
+  background: #d45d98;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+}
+
+.sidebar-label {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  color: #a77c9a;
+  margin: 0 12px 15px;
+}
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sidebar-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 14px 13px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-align: left;
+  color: #78617b;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar-icon {
+  width: 24px;
+  font-size: 21px;
+  text-align: center;
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+  background: white;
+  color: #d45d98;
+  box-shadow: 0 4px 15px rgba(180, 100, 150, 0.08);
+}
+
+.logout-button {
+  margin-top: auto;
+}
+
+/* MAIN CONTENT */
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+  padding: 35px 45px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.dashboard-header p,
+.dashboard-section > p,
+.section-heading p {
+  color: #998a9d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.dashboard-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fbd5e7;
+  color: #bd5489;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+/* HERO BANNER */
+
+.welcome-banner {
+  min-height: 290px;
+  padding: 42px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(54, 32, 48, 0.78),
+      rgba(54, 32, 48, 0.12)
+    ),
+    url("https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1600")
+    center 55% / cover;
+  overflow: hidden;
+}
+
+.welcome-content {
+  max-width: 520px;
+  color: white;
+}
+
+.welcome-tag {
+  color: #ffe1f0;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.welcome-banner h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.25;
+  margin: 15px 0;
+}
+
+.welcome-banner p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #fff4fa;
+  max-width: 440px;
+}
+
+.welcome-banner button {
+  margin-top: 15px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  background: linear-gradient(100deg, #d45d98, #a875db);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* EXPLORE SECTION */
+
+.dashboard-section {
+  margin-top: 40px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.dashboard-section h2 {
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.view-all-btn {
+  background: transparent;
+  border: none;
+  color: #d45d98;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* IMAGE CARDS */
+
+.dashboard-cards {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dashboard-card {
+  background: white;
+  border: 1px solid #f0e3ee;
+  border-radius: 17px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(170, 100, 150, 0.12);
+}
+
+.card-image {
+  height: 190px;
+  overflow: hidden;
+  background: #f5eaf1;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.dashboard-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin: 0 0 9px;
+  color: #443448;
+}
+
+.card-content p {
+  color: #998a9d;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 14px;
+}
+
+.card-link {
+  color: #d45d98;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* FOOTER */
+
+.dashboard-bottom {
+  margin-top: 45px;
+  padding: 20px 0;
+  border-top: 1px solid #f0e3ee;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #998a9d;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .dashboard-sidebar {
+    width: 205px;
+  }
+
+  .dashboard-main {
+    padding: 25px;
+  }
+
+  .card-image {
+    height: 160px;
+  }
+}
+
+@media (max-width: 650px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .dashboard-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .dashboard-logo {
+    margin: 5px 10px 15px;
+  }
+
+  .sidebar-label {
+    display: none;
+  }
+
+  .sidebar-navigation {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .sidebar-item {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .logout-button {
+    margin-top: 10px;
+  }
+
+  .dashboard-main {
+    padding: 22px 16px;
+  }
+
+  .welcome-banner {
+    min-height: 270px;
+    padding: 25px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card-image {
+    height: 210px;
+  }
+
+  .dashboard-bottom {
+    flex-direction: column;
+  }
+}
+
+/* GIFTGENIE ACCOUNT LOGO */
+
+.dashboard-user-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+}
+
+
+/* SIDEBAR GIFTGENIE LOGO */
+
+.dashboard-logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 5px 10px 50px;
+}
+
+.dashboard-logo img {
+  width: 190px;
+  height: 100px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
+}
+
+/* USER ACCOUNT INITIAL */
+
+.user-avatar {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fbd5e7, #eee5ff);
+  color: #bd5489;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  font-weight: 800;
+}
+

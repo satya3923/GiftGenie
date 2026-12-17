@@ -1,0 +1,510 @@
+
+/* ========================================
+   GIFTGENIE - OCCASIONS PAGE
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.occasions-page {
+  min-height: 100vh;
+  padding: 35px 7%;
+  background: #fff9fc;
+  color: #40334e;
+  font-family: inherit;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.occasions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.occasions-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #8d7797;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  transition: color 0.3s ease;
+}
+
+.occasions-back:hover {
+  color: #d34f91;
+}
+
+.occasions-header h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 0 0 10px;
+  font-weight: 750;
+  color: #40334e;
+}
+
+.occasions-header h1 span {
+  color: #d34f91;
+}
+
+.occasions-header p {
+  color: #897d92;
+  margin: 0;
+  font-size: 15px;
+}
+
+.occasions-wishlist {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  background: white;
+  border: 1px solid #f2dce9;
+  border-radius: 30px;
+  color: #d34f91;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.occasions-wishlist:hover {
+  background: #fff0f7;
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.occasions-hero {
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  padding: 45px 55px;
+  border-radius: 26px;
+  overflow: hidden;
+  position: relative;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(54, 35, 65, 0.82),
+      rgba(91, 54, 91, 0.48)
+    ),
+    url("https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=1600")
+    center 48% / cover no-repeat;
+  margin-bottom: 65px;
+}
+
+.occasions-hero-content {
+  max-width: 540px;
+  position: relative;
+  z-index: 1;
+}
+
+.occasions-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffe0ef;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.occasions-hero h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.2;
+  color: white;
+  margin: 0 0 15px;
+  font-weight: 750;
+}
+
+.occasions-hero p {
+  max-width: 430px;
+  color: #f8eaf3;
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.occasions-explore-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  color: #c74783;
+  padding: 14px 23px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.occasions-explore-button:hover {
+  background: #ffe7f2;
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   OCCASIONS SECTION
+======================================== */
+
+.occasions-content {
+  margin-bottom: 65px;
+}
+
+.occasions-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.occasions-section-heading > div > span {
+  color: #ce6195;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 750;
+}
+
+.occasions-section-heading h2 {
+  color: #40334e;
+  font-size: clamp(25px, 3vw, 32px);
+  margin: 9px 0;
+  font-weight: 750;
+}
+
+.occasions-section-heading p {
+  color: #897d92;
+  font-size: 15px;
+  margin: 0;
+}
+
+.occasions-total {
+  padding: 11px 19px;
+  border-radius: 30px;
+  background: #fce7f1;
+  color: #c74783;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* ========================================
+   OCCASION GRID
+======================================== */
+
+.occasions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+/* ========================================
+   OCCASION CARD
+======================================== */
+
+.occasion-card {
+  overflow: hidden;
+  border-radius: 22px;
+  background: white;
+  border: 1px solid #f0dce8;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.occasion-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(100, 50, 80, 0.13);
+}
+
+/* ========================================
+   OCCASION IMAGE
+======================================== */
+
+.occasion-image-wrapper {
+  height: 220px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #f8eaf2;
+}
+
+.occasion-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.occasion-card:hover .occasion-photo {
+  transform: scale(1.07);
+}
+
+.occasion-image-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(30, 20, 35, 0.42),
+    transparent 55%
+  );
+  pointer-events: none;
+}
+
+.occasion-number {
+  position: absolute;
+  bottom: 16px;
+  left: 18px;
+  z-index: 1;
+  color: white;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.occasion-image-heart {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+  background: white;
+  color: #d64f91;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ========================================
+   OCCASION CARD CONTENT
+======================================== */
+
+.occasion-card-content {
+  padding: 22px 24px 24px;
+}
+
+.occasion-card-content h3 {
+  margin: 0 0 9px;
+  font-size: 23px;
+  color: #40334e;
+  font-weight: 700;
+}
+
+.occasion-card-content p {
+  color: #81758c;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 42px;
+  margin: 0 0 12px;
+}
+
+/* ========================================
+   VIEW GIFTS BUTTON
+======================================== */
+
+.occasion-view-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px 17px;
+  border: none;
+  border-radius: 12px;
+  background: #fff0f7;
+  color: #c74783;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.occasion-view-button:hover {
+  background: #fbd9e9;
+}
+
+.occasion-view-button span {
+  font-size: 22px;
+}
+
+/* ========================================
+   LOADING / ERROR / EMPTY STATES
+======================================== */
+
+.occasions-loading,
+.occasions-error,
+.occasions-empty {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  border: 1px solid #f0dce8;
+  background: white;
+  border-radius: 20px;
+  color: #897d92;
+}
+
+.occasions-error button {
+  border: none;
+  background: #d34f91;
+  color: white;
+  padding: 11px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.occasions-empty h3 {
+  color: #40334e;
+  margin-bottom: 5px;
+}
+
+/* ========================================
+   BOTTOM BANNER
+======================================== */
+
+.occasions-bottom-banner {
+  padding: 35px 40px;
+  background: linear-gradient(
+    110deg,
+    #f9e4ef,
+    #eee8ff
+  );
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.occasions-bottom-banner > div > span {
+  color: #c74783;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.8px;
+}
+
+.occasions-bottom-banner h2 {
+  color: #40334e;
+  font-size: 27px;
+  margin: 10px 0;
+}
+
+.occasions-bottom-banner p {
+  color: #81758c;
+  margin: 0;
+  font-size: 14px;
+}
+
+.occasions-bottom-banner a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 23px;
+  background: #d34f91;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 12px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.occasions-bottom-banner a:hover {
+  background: #bd397b;
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+  .occasions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .occasions-page {
+    padding: 30px 5%;
+  }
+}
+
+@media (max-width: 700px) {
+  .occasions-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .occasions-wishlist {
+    align-self: flex-start;
+  }
+
+  .occasions-hero {
+    min-height: 300px;
+    padding: 30px 25px;
+    margin-bottom: 45px;
+    background-position: center;
+  }
+
+  .occasions-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .occasions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .occasion-image-wrapper {
+    height: 220px;
+  }
+
+  .occasions-bottom-banner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px 24px;
+  }
+
+  .occasions-bottom-banner h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 400px) {
+  .occasions-page {
+    padding: 22px 16px;
+  }
+
+  .occasion-card-content {
+    padding: 18px;
+  }
+
+  .occasion-card-content h3 {
+    font-size: 20px;
+  }
+}

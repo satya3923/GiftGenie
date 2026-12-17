@@ -1,0 +1,361 @@
+
+.find-gifts-page {
+  min-height: 100vh;
+  padding: 38px 5%;
+  background: #fffafd;
+  color: #443448;
+}
+
+.find-gifts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.find-back-link {
+  display: inline-block;
+  color: #c65391;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.find-gifts-header h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.find-gifts-header p,
+.find-products-heading p {
+  color: #938397;
+  margin: 0;
+}
+
+.find-wishlist-link {
+  padding: 13px 20px;
+  background: #fce8f2;
+  border-radius: 12px;
+  color: #c34d8d;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.find-gifts-banner {
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  padding: 40px 5%;
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(48, 25, 43, 0.82), rgba(48, 25, 43, 0.15)),
+    url("https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1600")
+    center/cover;
+  margin-bottom: 30px;
+}
+
+.find-banner-content {
+  max-width: 520px;
+  color: white;
+}
+
+.find-banner-content span {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.find-banner-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.find-banner-content p {
+  line-height: 1.7;
+}
+
+.find-search-section {
+  margin-bottom: 22px;
+}
+
+.find-search-section input {
+  width: 100%;
+  padding: 17px 20px;
+  border: 1px solid #eadce8;
+  border-radius: 13px;
+  background: white;
+  outline: none;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.find-search-section input:focus {
+  border-color: #cf5a9a;
+  box-shadow: 0 0 0 3px rgba(207, 90, 154, 0.1);
+}
+
+.find-filter-section {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #f9edf5;
+  margin-bottom: 38px;
+}
+
+.find-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.find-filter label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.find-filter select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eadce8;
+  border-radius: 9px;
+  background: white;
+  color: #59475a;
+  outline: none;
+}
+
+.find-products-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.find-products-heading h2 {
+  margin: 0 0 7px;
+  font-size: 25px;
+}
+
+.find-clear-button {
+  background: transparent;
+  color: #c65391;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.find-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.find-product-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #f0e5ed;
+  border-radius: 17px;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.find-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(90, 55, 85, 0.1);
+}
+
+.find-product-image {
+  height: 215px;
+  position: relative;
+  overflow: hidden;
+  background: #f5eaf1;
+}
+
+.find-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.find-heart-button {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #c65391;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.find-heart-button.selected {
+  color: #e33f80;
+}
+
+.find-product-details {
+  padding: 17px;
+}
+
+.find-product-category {
+  color: #c65391;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.find-product-details h3 {
+  font-size: 17px;
+  margin: 9px 0;
+}
+
+.find-product-details p {
+  color: #928395;
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 42px;
+}
+
+.find-product-rating {
+  color: #c18a35;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+.find-product-rating span {
+  color: #928395;
+}
+
+.find-product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.find-product-bottom strong {
+  font-size: 19px;
+}
+
+.find-add-button {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: linear-gradient(100deg, #d9579b, #a66bd1);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.find-empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9edf5;
+  border-radius: 16px;
+}
+
+.find-empty-state button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: #c65391;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .find-products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .find-filter-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .find-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .find-gifts-page {
+    padding: 24px 16px;
+  }
+
+  .find-gifts-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .find-gifts-header h1 {
+    font-size: 26px;
+  }
+
+  .find-filter-section {
+    grid-template-columns: 1fr;
+  }
+
+  .find-products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .find-product-image {
+    height: 240px;
+  }
+
+  .find-gifts-banner {
+    min-height: 250px;
+  }
+}
+
+.find-status-message {
+  margin: 15px 0;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #fff0f5;
+  color: #8b3a62;
+  font-size: 14px;
+}
+
+.find-status-message a {
+  color: #c04482;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.find-original-price {
+  display: block;
+  margin-top: 4px;
+  color: #888;
+  font-size: 13px;
+}
+
+.find-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.find-pagination button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.find-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
